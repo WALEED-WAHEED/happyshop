@@ -1,0 +1,12 @@
+Order ID: 4 
+State: Collected
+OrderedDateTime: 2026-01-19 16:44:53 
+ProgressingDateTime: 2026-01-19 16:46:42
+CollectedDateTime: 2026-01-19 16:46:46
+Items:
+ 0001    40 inch TV         ( 2) £ 538.00
+ 0005    Digital Camera     ( 1) £  89.99
+ 0008    USB2 drive         ( 1) £   7.99
+--------------------------------------------
+ Total                               £ 635.98
+
